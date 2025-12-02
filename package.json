@@ -1,0 +1,24 @@
+{
+  "name": "no-design",
+  "module": "main.ts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/main.ts"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "pg-promise": "^12.3.0"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/bun": "latest",
+    "@types/jest": "^30.0.0",
+    "@types/mocha": "^10.0.10"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

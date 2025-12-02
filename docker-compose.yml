@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: postgres_database
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: clean_arch_db
+    ports:
+      - "5432:5432"
